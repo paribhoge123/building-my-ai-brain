@@ -14,7 +14,7 @@ I am an Electronics Engineering student with a strong interest in Artificial Int
 * Document my learning journey publicly
 * Track growth over time
 
-## 📚 Topics Covered
+## 📚 Topics Covered 
 
 This repository focuses purely on AI and Machine Learning concepts, including:
 
