@@ -6,7 +6,7 @@ I am an Electronics Engineering student with a strong interest in Artificial Int
 
 ## 🎯 Goals
  
-* Build a consistent daily learning habit
+* Build a consistent daily learning habit 
 * Develop a strong foundation in AI and Machine Learning
 * Understand how modern AI systems (LLMs, agents, RAG) actually work
 * Go from core ML theory to real-world AI system design
