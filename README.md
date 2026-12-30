@@ -10,11 +10,11 @@ I am an Electronics Engineering student with a strong interest in  Artificial In
 * Develop a strong foundation in AI and Machine Learning
 * Understand how modern AI systems (LLMs, agents, RAG) actually work
 * Go from core ML theory to real-world AI system design
-* Prepare for AI/ML interviews and roles
+* Prepare for AI/ML interviews and roles 
 * Document my learning journey publicly
 * Track growth over time
  
-## 📚 Topics Covered 
+## 📚 Topics Covered   
 
 This repository focuses purely on AI and Machine Learning concepts, including:
 
